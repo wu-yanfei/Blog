@@ -21,6 +21,38 @@
   --waline-badge-color: var(--fi-single-link-color);
 }
 
+#waline .wl-meta-foot .wl-rss {
+  &:focus-within {
+    max-width: 100%;
+  }
+
+  > a {
+    color: var(--fi-global-font-secondary-color);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--fi-single-link-color);
+    }
+
+    > svg {
+      flex-shrink: 0;
+
+      // Waline draws the tile and shadows before the RSS symbol.
+      path:not(:last-child) {
+        display: none;
+      }
+
+      path:last-child {
+        fill: currentColor;
+      }
+    }
+
+    > span {
+      color: inherit;
+    }
+  }
+}
+
 .wl-info {
   flex: 1 0 100%;
   flex-wrap: wrap;
