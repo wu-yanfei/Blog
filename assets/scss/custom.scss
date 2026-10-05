@@ -1,35 +1,24 @@
-html[data-theme-mode='dark'] {
-  --waline-white: #000;
-  --waline-light-grey: #666;
-  --waline-dark-grey: #999;
-  --waline-color: #888;
-  --waline-bg-color: #1e1e1e;
-  --waline-bg-color-light: #272727;
-  --waline-bg-color-hover: #444;
-  --waline-border-color: #333;
-  --waline-disable-bg-color: #444;
-  --waline-disable-color: #272727;
-  --waline-bq-color: #272727;
-  --waline-info-bg-color: #272727;
-  --waline-info-color: #666;
-}
-
-@media (prefers-color-scheme: dark) {
-  html[data-theme-mode='auto'] {
-    --waline-white: #000;
-    --waline-light-grey: #666;
-    --waline-dark-grey: #999;
-    --waline-color: #888;
-    --waline-bg-color: #1e1e1e;
-    --waline-bg-color-light: #272727;
-    --waline-bg-color-hover: #444;
-    --waline-border-color: #333;
-    --waline-disable-bg-color: #444;
-    --waline-disable-color: #272727;
-    --waline-bq-color: #272727;
-    --waline-info-bg-color: #272727;
-    --waline-info-color: #666;
-  }
+// Reuse FixIt's runtime colors for light, dark, and automatic mode.
+// Scope these to the widget so Waline's root defaults cannot override them.
+#waline {
+  --waline-theme-color: var(--fi-single-link-color);
+  --waline-active-color: var(--fi-single-link-hover-color);
+  --waline-white: #fff;
+  --waline-color: var(--fi-global-font-color);
+  --waline-light-grey: var(--fi-global-font-secondary-color);
+  --waline-dark-grey: var(--fi-blockquote-color);
+  --waline-bg-color: var(--fi-global-background-color);
+  --waline-bg-color-light: var(--fi-header-background-color);
+  --waline-bg-color-hover: var(--fi-code-block-background-color);
+  --waline-border-color: var(--fi-global-border-color);
+  --waline-border: 1px solid var(--waline-border-color);
+  --waline-disable-bg-color: var(--fi-header-background-color);
+  --waline-disable-color: var(--fi-global-font-secondary-color);
+  --waline-code-bg-color: var(--fi-code-block-background-color);
+  --waline-bq-color: var(--fi-global-border-color);
+  --waline-info-bg-color: var(--fi-header-background-color);
+  --waline-info-color: var(--fi-global-font-secondary-color);
+  --waline-badge-color: var(--fi-single-link-color);
 }
 
 .wl-info {
