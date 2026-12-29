@@ -304,7 +304,7 @@ summaryLength = 20
   turnstileKey = "0x4AAAAAADio2mKy8xD1X2e5"
 
 [params.page.math]
-  enable = false
+  enable = true
   type = "katex"
 
 [params.codeblock]

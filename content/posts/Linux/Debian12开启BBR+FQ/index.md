@@ -1,5 +1,5 @@
 ---
-title: Debain12开启BBR+FQ
+title: Debian12开启BBR+FQ
 slug: debian12-enable-bbr-fq
 translationKey: debian12-enable-bbr-fq
 description: "记录在 Debian 12 中通过 sysctl 开启 BBR 拥塞控制与 FQ 队列，并验证配置是否生效。"
