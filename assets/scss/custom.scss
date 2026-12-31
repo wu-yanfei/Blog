@@ -80,34 +80,78 @@
   border-radius: 0.5rem;
 }
 
-// Homepage notebook preface separation above post list.
-.home.posts > .single {
-  margin-bottom: 1.25rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--fi-global-border-color);
+// Left-aligned Hero style for FixIt's native home-profile (PaperMod home-info aesthetic).
+.home.posts .home-profile {
+  text-align: left;
+  padding: 3.25rem 0 2.5rem;
 
-  .content {
-    margin-block: 0.5rem;
-    line-height: 1.75;
+  .home-title {
+    font-size: 2.1rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    padding: 0;
+    margin: 0 0 0.85rem;
+  }
+
+  .home-subtitle {
+    font-size: 0.975rem;
+    line-height: 1.85;
     color: var(--fi-global-font-secondary-color);
+    padding: 0;
+    margin: 0 0 1.2rem;
+
+    strong {
+      color: var(--fi-global-font-color);
+      font-weight: 600;
+    }
+  }
+
+  .links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0;
+    font-size: 1.3rem;
+
+    a {
+      color: var(--fi-global-font-secondary-color);
+      transition: color 0.2s ease, transform 0.2s ease;
+
+      &:hover,
+      &:focus-visible {
+        color: var(--fi-global-font-color);
+        transform: translateY(-1px);
+      }
+    }
   }
 }
 
-// Single-line centered footer: copyright + site visitor stats.
-footer .footer-container {
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.25rem 0;
+// Compact pagination-to-footer spacing and single-line centered footer.
+.pagination {
+  margin-bottom: 0;
+  padding-bottom: 0.35rem;
+}
 
-  .footer-line {
-    width: auto;
-  }
+footer {
+  padding: 0.4rem 0 1rem;
 
-  .footer-line:not(.d-none) + .footer-line:not(.d-none)::before {
-    content: '·';
-    margin: 0 0.6rem;
-    color: var(--fi-global-font-secondary-color);
+  .footer-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem 0;
+
+    .footer-line {
+      width: auto;
+    }
+
+    // Slightly smaller right margin compensates for leading template whitespace in .visitor.
+    .footer-line:not(.d-none) + .footer-line:not(.d-none)::before {
+      content: '·';
+      margin: 0 0.25rem 0 0.45rem;
+      color: var(--fi-global-font-secondary-color);
+    }
   }
 }

@@ -23,6 +23,9 @@ summaryLength = 20
       description = "记录技术、研究与折腾过程"
     [languages.zh-cn.params.header.subtitle]
       name = ""
+    [languages.zh-cn.params.home.profile]
+      title = "Fly.log"
+      subtitle = "这里是 <strong>wu-yanfei</strong> 的个人博客与长期技术备忘库。<br>研究方向为生物信息学与药物发现，平时也会折腾 Linux、网络、Docker 自托管与 AI 工作流。<br>主要把踩过的坑和跑通的配置记下来，方便自己回看，也供遇到类似问题的人参考。"
     [languages.zh-cn.params.search]
       placeholder = "搜索文章"
 
@@ -36,6 +39,9 @@ summaryLength = 20
       description = "Notes on tech, research, and experiments"
     [languages.en.params.header.subtitle]
       name = ""
+    [languages.en.params.home.profile]
+      title = "Fly.log"
+      subtitle = "Welcome to <strong>wu-yanfei</strong>'s personal blog and technical notebook.<br>I work on bioinformatics and drug discovery, and tinker with Linux, networking, Docker self-hosting, and AI workflows.<br>Most posts here are practical configs and troubleshooting notes kept for future reference."
     [languages.en.params.search]
       placeholder = "Search posts"
 
@@ -210,8 +216,10 @@ summaryLength = 20
 [params.home]
 
 [params.home.profile]
-  enable = false
+  enable = true
   onlyFirstPage = true
+  typeit = false
+  social = true
 
 [params.home.posts]
   enable = true
@@ -240,6 +248,8 @@ summaryLength = 20
 
 [params.social]
   GitHub = "wu-yanfei"
+  Telegram = "aijdkkd"
+  RSS = true
 
 [params.tagcloud]
   enable = true
