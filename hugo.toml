@@ -58,9 +58,18 @@ summaryLength = 20
 
 [outputs]
   _merge = "shallow"
+  page = ["html"]
 
 [taxonomies]
-  _merge = "shallow"
+  _merge = "none"
+  category = "categories"
+  tag = "tags"
+
+[[cascade]]
+  [cascade.sitemap]
+    disable = true
+  [cascade.target]
+    kind = "{taxonomy,term}"
 
 
 [permalinks]
@@ -320,6 +329,9 @@ summaryLength = 20
 [params.page.math]
   enable = true
   type = "katex"
+
+[params.page.seo.publisher]
+  name = "Fly.log"
 
 [params.codeblock]
   wrapper = true
