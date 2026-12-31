@@ -1,0 +1,1 @@
+Welcome to **wu-yanfei**'s personal blog and technical notebook. I work on bioinformatics and drug discovery, and spend my spare time tinkering with Linux servers, home and lab networking, Docker self-hosting, and AI workflows. Most posts here are practical configs and troubleshooting notes kept for future reference.

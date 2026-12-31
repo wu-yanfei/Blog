@@ -22,7 +22,7 @@ summaryLength = 20
     [languages.zh-cn.params]
       description = "记录技术、研究与折腾过程"
     [languages.zh-cn.params.header.subtitle]
-      name = "记录技术、研究与折腾过程"
+      name = ""
     [languages.zh-cn.params.search]
       placeholder = "搜索文章"
 
@@ -35,7 +35,7 @@ summaryLength = 20
     [languages.en.params]
       description = "Notes on tech, research, and experiments"
     [languages.en.params.header.subtitle]
-      name = "Notes on tech, research, and experiments"
+      name = ""
     [languages.en.params.search]
       placeholder = "Search posts"
 
@@ -187,7 +187,7 @@ summaryLength = 20
   typeit = false
 
 [params.header.subtitle]
-  name = "记录技术、研究与折腾过程"
+  name = ""
   typeit = false
 
 [params.breadcrumb]
@@ -203,11 +203,15 @@ summaryLength = 20
   license = ""
 
 [params.footer.powered]
-  enable = true
+  enable = false
   hugoLogo = false
   themeLogo = false
 
 [params.home]
+
+[params.home.profile]
+  enable = false
+  onlyFirstPage = true
 
 [params.home.posts]
   enable = true

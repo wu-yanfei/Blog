@@ -79,3 +79,35 @@
 .wl-captcha-container iframe {
   border-radius: 0.5rem;
 }
+
+// Homepage notebook preface separation above post list.
+.home.posts > .single {
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--fi-global-border-color);
+
+  .content {
+    margin-block: 0.5rem;
+    line-height: 1.75;
+    color: var(--fi-global-font-secondary-color);
+  }
+}
+
+// Single-line centered footer: copyright + site visitor stats.
+footer .footer-container {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem 0;
+
+  .footer-line {
+    width: auto;
+  }
+
+  .footer-line:not(.d-none) + .footer-line:not(.d-none)::before {
+    content: '·';
+    margin: 0 0.6rem;
+    color: var(--fi-global-font-secondary-color);
+  }
+}
